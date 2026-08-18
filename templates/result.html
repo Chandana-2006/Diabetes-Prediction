@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Prediction Result</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="result-container">
+
+        <h1>Prediction Result</h1>
+
+
+        <div class="result-box">
+
+            <h2>
+                {{ result }}
+            </h2>
+
+            <p>
+                {{ message }}
+            </p>
+
+
+            {% if probability is not none %}
+
+                <div class="probability">
+
+                    Model estimated probability:
+
+                    <strong>
+                        {{ probability }}%
+                    </strong>
+
+                </div>
+
+            {% endif %}
+
+        </div>
+
+
+        <a href="/" class="back-button">
+            Check Another Patient
+        </a>
+
+
+        <p class="disclaimer">
+
+            ⚠️ This application is for educational
+            and demonstration purposes only.
+            It is not a medical diagnosis.
+
+        </p>
+
+    </div>
+
+</body>
+
+</html>

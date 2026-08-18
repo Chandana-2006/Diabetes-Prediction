@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Diabetes Prediction</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Diabetes Prediction</h1>
+
+        <p class="subtitle">
+            Enter patient information to predict
+            the likelihood of diabetes.
+        </p>
+
+
+        <form action="/predict" method="POST">
+
+
+            <!-- Pregnancies -->
+
+            <div class="form-group">
+
+                <label for="pregnancies">
+                    Number of Pregnancies
+                </label>
+
+                <input
+                    type="number"
+                    id="pregnancies"
+                    name="pregnancies"
+                    min="0"
+                    required
+                >
+
+            </div>
+
+
+            <!-- Glucose -->
+
+            <div class="form-group">
+
+                <label for="glucose">
+                    Glucose Level
+                </label>
+
+                <input
+                    type="number"
+                    id="glucose"
+                    name="glucose"
+                    step="0.1"
+                    min="0"
+                    required
+                >
+
+            </div>
+
+
+            <!-- Blood Pressure -->
+
+            <div class="form-group">
+
+                <label for="blood_pressure">
+                    Blood Pressure
+                </label>
+
+                <input
+                    type="number"
+                    id="blood_pressure"
+                    name="blood_pressure"
+                    step="0.1"
+                    min="0"
+                    required
+                >
+
+            </div>
+
+
+            <!-- Skin Thickness -->
+
+            <div class="form-group">
+
+                <label for="skin_thickness">
+                    Skin Thickness
+                </label>
+
+                <input
+                    type="number"
+                    id="skin_thickness"
+                    name="skin_thickness"
+                    step="0.1"
+                    min="0"
+                    required
+                >
+
+            </div>
+
+
+            <!-- Insulin -->
+
+            <div class="form-group">
+
+                <label for="insulin">
+                    Insulin
+                </label>
+
+                <input
+                    type="number"
+                    id="insulin"
+                    name="insulin"
+                    step="0.1"
+                    min="0"
+                    required
+                >
+
+            </div>
+
+
+            <!-- BMI -->
+
+            <div class="form-group">
+
+                <label for="bmi">
+                    BMI
+                </label>
+
+                <input
+                    type="number"
+                    id="bmi"
+                    name="bmi"
+                    step="0.1"
+                    min="0"
+                    required
+                >
+
+            </div>
+
+
+            <!-- Diabetes Pedigree Function -->
+
+            <div class="form-group">
+
+                <label for="diabetes_pedigree">
+                    Diabetes Pedigree Function
+                </label>
+
+                <input
+                    type="number"
+                    id="diabetes_pedigree"
+                    name="diabetes_pedigree"
+                    step="0.001"
+                    min="0"
+                    required
+                >
+
+            </div>
+
+
+            <!-- Age -->
+
+            <div class="form-group">
+
+                <label for="age">
+                    Age
+                </label>
+
+                <input
+                    type="number"
+                    id="age"
+                    name="age"
+                    min="1"
+                    required
+                >
+
+            </div>
+
+
+            <button type="submit">
+                Predict Diabetes
+            </button>
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>
